@@ -137,9 +137,9 @@ R²: 0.76
 ##  Author
 
 **Archita Shukla**
-- GitHub: [@architashukla](https://github.com/architashukla)
+- GitHub: [@architashukla](https://github.com/archita34)
 - LinkedIn: [Archita Shukla](https://linkedin.com/in/architashukla)
-- Email: architashukla2022@vitbhopal.ac.in
+- Email: architashukla46@gmail.com
 
 
 ##  Acknowledgments
